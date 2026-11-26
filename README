@@ -1,0 +1,60 @@
+
+SkillBridge is a web-based Skill Gap Analyzer inspired by the **Pradhan Mantri Kaushal Vikas Yojana (PMKVY)**. It helps students evaluate their current skill levels, identify areas for improvement, and explore learning resources to enhance their employability.
+
+## Features
+
+- **User Registration & Login:** Students can create accounts and log in.
+- **Skill Assessment:** Evaluate skills such as Python, Communication, Problem Solving, Teamwork, and Data Analysis.
+- **Skill Gap Analysis:** Identify strengths and areas that need improvement.
+- **Personalized Recommendations:** Get learning resources based on assessment results.
+- **MongoDB Integration:** Store user accounts and assessment submissions.
+
+## Tech Stack
+
+- Next.js
+- React.js
+- JavaScript
+- MongoDB
+- Mongoose
+- CSS
+- Node.js
+
+## Getting Started
+
+1. Clone the repository.
+2. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+3. Create a `.env.local` file in the project root.
+
+4. Add your MongoDB connection string:
+
+   ```env
+   MONGODB_URI=your_mongodb_connection_string
+   ```
+
+5. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+6. Open [http://localhost:3000](http://localhost:3000).
+
+## Project Objective
+
+The objective of SkillBridge is to demonstrate how technology can help students understand their skill levels, identify skill gaps, and access relevant learning resources for career development.
+
+## Future Scope
+
+- AI-based personalized learning recommendations.
+- More skill assessment categories.
+- Progress tracking and analytics.
+- Integration with additional learning platforms.
+
+---
+
+**Developed as an academic project inspired by PMKVY.**
